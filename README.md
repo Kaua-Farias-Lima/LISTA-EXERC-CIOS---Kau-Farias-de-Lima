@@ -103,42 +103,6 @@ Os arquivos seguem o padrão `KauaFariasLima_<TEMA>_Ex<NÚMERO>_<RA>.java`.
 | [35](AtividadePesquisa_ARRAY/KauaFariasLima_ARRAY_Ex35_0027098.java) | Conta quantos números pares existem no vetor |
 | [36](AtividadePesquisa_ARRAY/KauaFariasLima_ARRAY_Ex36_0027098.java) | Altera um item do vetor e exibe a lista antes e depois |
 
-## Como executar
-
-### Pré-requisitos
-
-- [JDK](https://adoptium.net/) instalado
-- [Git](https://git-scm.com/) (opcional, para clonar o repositório)
-
-### Pelo terminal
-
-1. Clone o repositório e entre na pasta:
-
-```bash
-git clone https://github.com/Kaua-Farias-Lima/LISTA-EXERC-CIOS---Kau-Farias-de-Lima.git
-cd LISTA-EXERC-CIOS---Kau-Farias-de-Lima
-```
-
-2. Compile o exercício desejado (exemplo com o exercício 01):
-
-```bash
-javac -encoding UTF-8 -d bin AtividadePesquisa_IF/KauaFariasLima_IF_Ex01_0027098.java
-```
-
-3. Execute informando o pacote e o nome da classe:
-
-```bash
-java -cp bin AtividadePesquisa_IF.KauaFariasLima_IF_Ex01_0027098
-```
-
-### Por uma IDE (Eclipse, IntelliJ ou VS Code)
-
-1. Crie um projeto Java.
-2. Copie as pastas `AtividadePesquisa_*` para a pasta `src`, pois cada uma corresponde a um pacote.
-3. Abra o exercício desejado e execute o método `main`.
-
-> **Observação:** Nos exercícios de `switch` com letras (10 e 12), digite em **maiúsculo**.
-
 ## Autor
 
 **Kauã Farias de Lima**<br>
